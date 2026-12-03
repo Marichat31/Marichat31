@@ -22,27 +22,23 @@
 
 <h2> Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px"></h2>
 
-**Dominio principal**
+**Lenguajes y frameworks**
 
-<a href="https://github.com/Marichat31?tab=repositories&language=javascript"><img width="40px" src="https://skillicons.dev/icons?i=js" /></a>
-<a href="https://github.com/Marichat31?tab=repositories&language=java"><img width="40px" src="https://skillicons.dev/icons?i=java" /></a>
-<a href="https://github.com/Marichat31?tab=repositories&language=dart"><img width="40px" src="https://skillicons.dev/icons?i=dart" /></a>
-<a href="https://github.com/Marichat31/App_Movie"><img width="40px" src="https://skillicons.dev/icons?i=flutter" /></a>
-<img width="40px" src="https://skillicons.dev/icons?i=git" />
-<img width="40px" src="https://skillicons.dev/icons?i=github" />
+<img src="https://skillicons.dev/icons?i=js,java,dart,flutter,cs,dotnet,vue,nodejs,express" />
 
-**También he trabajado con**
+**Bases de datos**
 
-<img width="40px" src="https://skillicons.dev/icons?i=vue" />
-<img width="40px" src="https://skillicons.dev/icons?i=nodejs" />
-<img width="40px" src="https://skillicons.dev/icons?i=express" />
-<img width="40px" src="https://skillicons.dev/icons?i=mongodb" />
-<img width="40px" src="https://skillicons.dev/icons?i=cs" />
-<img width="40px" src="https://skillicons.dev/icons?i=dotnet" />
-<img width="40px" src="https://skillicons.dev/icons?i=py" />
-<img width="40px" src="https://skillicons.dev/icons?i=cpp" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,firebase" />
 
-*Python: nivel básico*
+*También: LiteDB*
+
+**Herramientas y análisis de datos**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,powerbi" />
+
+**Nivel básico**
+
+<img src="https://skillicons.dev/icons?i=py,cpp" />
 
 <h2> Proyectos destacados </h2>
 
